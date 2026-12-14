@@ -11,13 +11,13 @@ gem "bundler-audit"
 gem "image_processing", "~> 1.14"
 gem "importmap-rails"
 gem "jbuilder"
-gem "pg", "~> 1.6"
+gem "pg", "~> 1.7"
 gem "puma", ">= 6.4.3"
 gem "rails", "~> 8.1"
 gem "redis", "~> 5.4"
 gem "rexml", ">= 3.3.9"
 gem "rubocop-rails"
-gem "sidekiq", "8.1.7"
+gem "sidekiq", "8.1.8"
 gem "sprockets-rails"
 gem "stimulus-rails"
 gem "turbo-rails"
@@ -32,7 +32,7 @@ gem 'yabeda-sidekiq'
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
-  gem "debug", "1.11.1", platforms: %i[ mri windows ]
+  gem "debug", "1.11.2", platforms: %i[ mri windows ]
   gem "rspec-rails"
   gem "rubocop-rspec"
   gem "rubocop-capybara", ">= 2.21.0"  # Required for RuboCop 1.84+ compatibility
